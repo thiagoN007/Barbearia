@@ -1,0 +1,273 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Edu+NSW+ACT+Hand+Pre:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+HU:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Text:wght@200..700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins",sans-serif;
+    
+}
+
+body {
+    overflow-x: hidden;
+
+}
+
+
+.logo {
+    font-weight: 600;
+}
+
+.cabeçalho {
+    padding: 20px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #000;
+    color: #ffffff;
+    width: 100%;
+    top: 0px;
+    position: fixed;
+    z-index: 1;
+
+}
+
+#btn-hamburguer {
+    width: 100%;
+    display: none;
+}
+
+
+.links {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+#ativo {
+    text-decoration: underline;
+}
+
+.nav-bar {
+    display: flex;
+    gap: 3rem;
+    margin-right: 20px;
+}
+
+.nav-bar li {
+    list-style: none;
+
+}
+
+.nav-bar a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 18px;
+    transition: 0.5s ease-in-out;
+    font-weight: 600;
+}
+
+.nav-bar a:hover {
+    text-decoration: underline;
+}
+
+ul {
+    width: 100%;
+}
+
+
+.content {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 150px;
+    gap: 2rem;
+}
+
+.textos h1 {
+    font-size: 3.5rem;
+    line-height: 35px;
+    margin-bottom: 12px;
+}
+
+.textos p {
+    font-size: 16px;
+}
+
+.imagem img {
+    width: 550px;
+    border-radius: 20px;
+}
+
+.imagem img:hover {
+    cursor: pointer;
+}
+
+h4 {
+    font-size: 16px;
+    margin-bottom: 15px;
+
+}
+
+button {
+    width: 70%;
+    padding: 13px;
+    background: #000;
+    color: #ffffff;
+    border-radius: 20px;
+    margin-top: 20px;
+    transition: 0.3s ease-in-out;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+
+}
+
+button:hover {
+    background: #332e2e; 
+    color: #ffffff;
+
+}
+
+.btn-agendar a{
+    color: #ffffff;
+    text-decoration: none;
+}
+
+i {
+    font-size: 16px;
+    margin-left: 5px;
+}
+
+/*Fim secao 1*/
+
+.content-2{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 40px 60px 40px;
+    gap: 2rem;
+    flex-direction: row-reverse;
+    margin-bottom: 0;
+}
+
+.textos-2 h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+}
+
+.textos-2 p {
+    text-align: center;
+}
+
+.imagem-2 img {
+    width: 550px;
+    border-radius: 20px;
+    transition: 2s ease;
+}
+
+.imagem-2 img:hover {
+    cursor: pointer;
+}
+
+/*Fim sobre */
+
+.content-3 {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 40px 60px 40px;
+    gap: 2rem;
+    flex-direction: row;
+    margin-bottom: 0;
+}
+
+
+.textos-3 h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+}
+
+.imagem-3 img {
+    width: 550px;
+    border-radius: 20px;
+}
+
+.content-4 {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 40px 60px 40px;
+    gap: 2rem;
+    flex-direction: column;
+    margin-bottom: 0;
+}
+
+.textos-4 h1 {
+    text-align: center;
+    font-size: 2.0rem;
+}
+
+.cortes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    flex-grow: 1;
+}
+
+.cortes img {
+    width: 380px;
+    border-radius: 20px;
+    transition: 0.2s ease-in-out;
+}
+
+img:hover {
+    cursor: pointer;
+}
+
+h3{
+    text-align: center;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.conteudo-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer {
+    background: #000;
+    padding: 20px;
+    margin-top: 40px;
+    
+}
+
+.redes a {
+    padding: 5px;
+}
+
+footer h5 {
+    color: #ffffff;
+}
+
+i {
+    color: #ffffff;
+}
+
+
+.textos-3 h1{
+    text-align: center;
+}
